@@ -1,0 +1,251 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f8f1eb;
+    color: #745b55;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.hidden {
+    display: none !important;
+}
+
+.welcome {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background:
+        radial-gradient(circle at 20% 20%, #f5dce0, transparent 35%),
+        radial-gradient(circle at 80% 80%, #eadbd0, transparent 35%),
+        #f8f1eb;
+}
+
+.welcome-card {
+    text-align: center;
+    max-width: 420px;
+    width: 100%;
+    background: #fffaf6;
+    padding: 55px 25px;
+    border: 1px solid #ead9d0;
+    border-radius: 180px 180px 25px 25px;
+    box-shadow: 0 15px 50px #a9827620;
+    animation: appear 1s ease;
+}
+
+.tiny {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #ba8986;
+}
+
+.tulip {
+    font-size: 75px;
+    margin: 30px;
+    animation: float 3s infinite ease-in-out;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+.welcome h1 {
+    font-size: 38px;
+    color: #9d7375;
+}
+
+button {
+    background: #bd9292;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    padding: 15px 25px;
+    cursor: pointer;
+    font-family: inherit;
+    margin: 20px 0;
+    transition: .3s;
+}
+
+button:hover {
+    background: #a9787b;
+    transform: translateY(-3px);
+}
+
+.welcome small {
+    display: block;
+    color: #b69b94;
+    font-size: 11px;
+}
+
+.main {
+    max-width: 850px;
+    margin: auto;
+    animation: appear 1s ease;
+}
+
+nav {
+    text-align: center;
+    padding: 25px;
+    letter-spacing: 2px;
+    color: #aa8580;
+    font-size: 12px;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: #f2e3dc;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 68px);
+    color: #956d70;
+    line-height: 1.2;
+    margin: 25px 0;
+}
+
+.hero p {
+    line-height: 1.8;
+    color: #9c8179;
+}
+
+.hero-flower {
+    font-size: 90px;
+    margin: 30px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.signature {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.section {
+    padding: 75px 25px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    color: #956d70;
+}
+
+.flowers {
+    background: #fffaf6;
+}
+
+.bouquet {
+    font-size: 48px;
+    margin: 35px 0;
+    letter-spacing: 5px;
+}
+
+.section p {
+    max-width: 480px;
+    margin: 15px auto;
+    line-height: 1.9;
+    color: #9b827b;
+    white-space: pre-line;
+}
+
+.letter {
+    background: #f1e5df;
+}
+
+.paper {
+    max-width: 500px;
+    margin: 35px auto 0;
+    background: #fffaf4;
+    padding: 35px;
+    text-align: left;
+    box-shadow: 0 10px 30px #94746c15;
+    transform: rotate(-1deg);
+}
+
+.paper-icon {
+    font-size: 35px;
+}
+
+.paper h3 {
+    color: #a47779;
+}
+
+.paper p {
+    white-space: pre-line;
+    line-height: 2;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+}
+
+.ending {
+    text-align: right;
+    font-style: italic;
+}
+
+.reasons {
+    background: #fffaf6;
+}
+
+.reason {
+    max-width: 450px;
+    min-height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    padding: 25px;
+    border: 1px solid #e6cfc9;
+    border-radius: 15px;
+    background: #f7eeea;
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    color: #9d7375;
+}
+
+footer {
+    background: #e9d7d0;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+footer div {
+    font-size: 35px;
+    color: #ad7d80;
+}
+
+footer h2 {
+    color: #926c6d;
+}
+
+footer small {
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
